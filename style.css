@@ -22,8 +22,10 @@ body {
 header {
   background: var(--brand-color);
   color: var(--white);
-  padding: 2rem;
-  text-align: center;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 nav {
@@ -34,12 +36,8 @@ nav {
 nav ul {
   list-style: none;
   padding: 0;
-  text-align: center;
-}
-
-nav li {
-  display: inline-block;
-  margin: 0 0.8rem;
+  display: flex;
+  gap: 20px;
 }
 
 nav a {
@@ -142,6 +140,15 @@ select:focus {
   outline: 3px solid var(--brand-color);
   outline-offset: 2px;
   border-color: transparent;
+}
+
+.hero-banner {
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #eaf2fb;
+  text-align: center;
 }
 
 footer {
