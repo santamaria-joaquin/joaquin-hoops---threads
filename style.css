@@ -151,6 +151,15 @@ select:focus {
   text-align: center;
 }
 
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.product-card {
+  flex: 1 1 240px;
+}
 
 footer {
   text-align: center;
