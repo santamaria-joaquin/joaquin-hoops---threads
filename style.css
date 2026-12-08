@@ -186,6 +186,16 @@ select:focus {
   gap: 16px;
 }
 
+@media (min-width: 700px) {
+  .page {
+    grid-template-columns: 220px 1fr;
+    grid-template-areas:
+      "masthead masthead"
+      "side     main"
+      "foot     foot";
+  }
+}
+
 header { 
   grid-area: masthead;
 }
