@@ -176,6 +176,32 @@ select:focus {
   flex: 1 1 240px;
 }
 
+.page {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  grid-template-areas:
+    "masthead masthead"
+    "side     main"
+    "foot     foot";
+  gap: 16px;
+}
+
+header { 
+  grid-area: masthead;
+}
+
+aside  { 
+  grid-area: side; 
+}
+
+main   { 
+  grid-area: main;
+}
+
+footer { 
+  grid-area: foot; 
+}
+
 footer {
   text-align: center;
   padding: 2rem;
